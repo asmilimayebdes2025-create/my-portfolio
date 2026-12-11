@@ -1,0 +1,276 @@
+/* ---------- RESET & VARIABLES ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cream: #dfdeb2;
+  --maroon: #6e1f4a;
+  --pink: #c4687f;
+  --slate: #7b9aa8;
+  --dark: #2b1a22;
+  --accent: #b4476b;
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "Inter", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 6%;
+  background: var(--cream);
+}
+
+.logo {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 32px;
+}
+
+.navbar nav a {
+  font-size: 11px;
+  color: var(--dark);
+}
+
+.navbar nav a:hover {
+  color: var(--accent);
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  background: var(--maroon);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 50px 6%;
+}
+
+.hero-text {
+  max-width: 480px;
+}
+
+.hero-tag {
+  font-size: 8px;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 1;
+  margin-bottom: 22px;
+}
+
+.hero h1 em {
+  font-weight: 400;
+  font-style: italic;
+}
+
+.hero-intro {
+  font-size: 12px;
+  max-width: 380px;
+}
+
+.hero-photo {
+  width: 340px;
+  height: 260px;
+  border-radius: 6px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+/* ---------- SELECTED WORKS ---------- */
+.works {
+  padding: 60px 6%;
+}
+
+.works h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--maroon);
+}
+
+.section-sub {
+  font-size: 9px;
+  color: var(--accent);
+}
+
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px 60px;
+  margin-top: 30px;
+}
+
+.work-card {
+  text-align: center;
+}
+
+.work-img {
+  height: 220px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  margin-bottom: 14px;
+}
+
+.work-card h3 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.25;
+  color: var(--maroon);
+}
+
+.work-tag {
+  font-size: 9px;
+  color: var(--accent);
+  margin: 6px 0;
+}
+
+.work-desc {
+  font-size: 9px;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+/* ---------- ABOUT ---------- */
+.about {
+  background: var(--pink);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 50px 6%;
+}
+
+.about-photo {
+  width: 280px;
+  height: 200px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.about-text {
+  max-width: 520px;
+  text-align: right;
+}
+
+.about-text h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+
+.about-text p {
+  font-size: 10px;
+  margin-bottom: 14px;
+}
+
+/* ---------- CONNECT ---------- */
+.connect {
+  text-align: center;
+  padding: 50px 6% 260px;
+}
+
+.connect h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 30px;
+  color: var(--maroon);
+  margin-bottom: 4px;
+}
+
+.connect .section-sub {
+  margin-bottom: 20px;
+}
+
+.contact-line {
+  font-size: 9px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.contact-line a:hover {
+  color: var(--accent);
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: var(--slate);
+  color: #fff;
+  text-align: center;
+  padding: 20px 6%;
+  font-size: 7px;
+  text-transform: uppercase;
+}
+
+/* ---------- TABLET & MOBILE ---------- */
+@media (max-width: 800px) {
+  .hero,
+  .about {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero-photo,
+  .about-photo {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .about-text {
+    text-align: left;
+  }
+
+  .works-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .connect {
+    padding-bottom: 120px;
+  }
+}
